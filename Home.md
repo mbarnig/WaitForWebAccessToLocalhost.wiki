@@ -22,7 +22,7 @@ The main class is LocalHost.swift. Three methods are used:
 
 The webGET function uses an [URLSession](https://developer.apple.com/reference/foundation/urlsession) class to request an URL. If the server doesn't answer, the app waits one second (func waitOneSecond) and repeats the connection trial with webGET, via the function doItAgain().
 
-Errors, progress and success messages are notified with a NotificationCenter.default.post method.
+Errors, progress and success messages are notified with a NotificationCenter.default.post method to the ViewController.
 
 
  
